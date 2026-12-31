@@ -12,9 +12,9 @@
 #include <ArduinoJson.h>
 
 // ===== CONFIGURATION =====
-#define WIFI_SSID "abcd"                    // CHANGE THIS
-#define WIFI_PASSWORD "12345678"            // CHANGE THIS
-#define HOME_NODE_IP "192.168.1.100"        // CHANGE TO HOME NODE IP
+#include "secrets.h"
+
+
 #define HOME_NODE_PORT 80
 
 // ===== PIN DEFINITIONS =====

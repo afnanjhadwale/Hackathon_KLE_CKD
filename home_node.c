@@ -15,10 +15,10 @@
 #include <ArduinoJson.h>
 
 // ===== CONFIGURATION =====
-#define WIFI_SSID "abcd"                              // CHANGE THIS
-#define WIFI_PASSWORD "12345678"                      // CHANGE THIS
-#define BOT_TOKEN "8350601538:AAAHTc1fpRKBm7XEdUYXwzKBiLSq2xT3StVw"  // CHANGE THIS
-const String WEATHER_API_KEY = "6929ff9c9300336462813ae4059e2deac1";  // CHANGE THIS
+#include "secrets.h"
+
+
+const String WEATHER_API_KEY = WEATHER_API_KEY_VALUE;
 const String WEATHER_CITY = "Bengaluru";
 
 // ===== PIN DEFINITIONS =====
