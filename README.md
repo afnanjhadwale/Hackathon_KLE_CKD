@@ -4,7 +4,9 @@
 
 [Project notes](https://afnanjhadwale.github.io/#note-6) · [Virtual lab](https://afnanjhadwale.github.io/#lab) · [Portfolio](https://afnanjhadwale.github.io/) · [ESP32 build](.github/workflows/firmware.yml)
 
-# AgroSmart · KLE hackathon
+# AgroSmart · KLE Hackathon 2025
+
+**Top 10 of 86 teams** · [Compare the three AgroSmart prototypes](https://afnanjhadwale.github.io/#note-6)
 
 A field ESP32 wakes, samples sensors and sends a JSON report to a second ESP32 over local Wi-Fi. The home board hosts the dashboard and pump controller. The original concept explored LoRa. The published sketches use HTTP.
 
